@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "scope": "Local references, media exclusions, synthetic resource/developer fixtures and ontology relations",
+  "localLinks": 80,
+  "authoredFiles": 77,
+  "errors": [],
+  "fixturesSha256": "c2f72d429067cf82cf70096a41b14abe8ce9f9d7ceffa8cbec394f8dce8afa5e",
+  "developmentFixturesSha256": "e61c8b4a7b7043191807ed68092f92c6df189caec07f2bd8b312267d643dbbbf"
+}

@@ -1,0 +1,86 @@
+{
+  "edition": "generic-synthetic",
+  "status": "passed",
+  "checks": {
+    "unitTests": 73,
+    "browserTests": 14,
+    "cliCases": 6,
+    "typeCheck": "passed",
+    "productionBuild": "passed",
+    "localReferencesAndFixtures": "passed",
+    "desktopAndMobileVisualReview": "passed",
+    "actionInputOutputContracts": "passed",
+    "browserStatePersistence": "passed",
+    "developerActionContracts": "passed",
+    "legacyBrowserStateMigration": "passed",
+    "skillPackageValidation": "3 passed",
+    "independentAgentSkillInvocation": "passed"
+  },
+  "retainedTopics": [
+    "ITSM concepts",
+    "workflow and integration",
+    "Spoke and Action contracts",
+    "Subflow execution",
+    "intent planning",
+    "operational ontology",
+    "state machines",
+    "outcome metrics"
+  ],
+  "demoScope": "Offline intent parsing and local Skill API execution with shared file persistence. Agents use SKILL.md instructions and the executable CLI; the workbench invokes the same registered Skill entrypoint. Business objects, builds and deployments remain synthetic. No external model or production integration.",
+  "versionControl": {
+    "initialized": false,
+    "committed": false,
+    "pushed": false
+  },
+  "validatedOn": "2026-11-13",
+  "demoCatalog": {
+    "spokes": 7,
+    "actions": 57,
+    "subflows": 24,
+    "workflows": 12,
+    "skills": 3
+  },
+  "crossSystemCases": [
+    "read-only compute/storage/network diagnosis",
+    "idempotent Incident registration and assignment",
+    "Problem correlation and incremental incident references",
+    "Change draft requires an existing Problem",
+    "Change remains draft/pending without resource mutation",
+    "conflicting proposal preserves the existing Change",
+    "healthy resource does not create Incident or Problem",
+    "browser reload and reset"
+  ],
+  "developerLifecycleCases": [
+    "application request creates linked repository/environment/pipeline before fulfilment",
+    "MySQL quota and application binding checked before provisioning",
+    "equivalent requests and successful builds are reused",
+    "CI failures retain attempts without producing artifacts",
+    "deployment uses an exact application and commit artifact",
+    "unhealthy deployment preserves the current running version",
+    "rollback restores the previous successful artifact without repeated toggling",
+    "browser reload retains requests, artifacts, failed attempts and rollback",
+    "older browser storage preserves existing alert and ITSM records"
+  ],
+  "skillRuntimeCases": [
+    "Skill CLI invokes the local API and runs actual demo workflows",
+    "browser and CLI display the same invocation and business object IDs",
+    "Skill definitions are loaded and content hashes recorded",
+    "explicit Skill workflow allowlist is enforced",
+    "missing definitions stop before writes",
+    "exact invocation retry is deduplicated and conflicting reuse rejected",
+    "serialized invocation and atomic persisted state survive service recreation",
+    "legacy browser snapshot imported only into an empty service and backed up before replacement",
+    "test browser service uses a separate port and state file"
+  ],
+  "actualSkillInvocation": {
+    "skill": "demo-service-request",
+    "source": "independent agent via CLI",
+    "invocationId": "skill-69ad0c99-3f38-439e-b031-ce676faf91e5",
+    "workflow": "request-app",
+    "application": "lab-skill-entry",
+    "applicationId": "APP-LAB-0001",
+    "requestId": "REQ-LAB-0001",
+    "requestStatus": "fulfilled",
+    "status": "succeeded"
+  }
+}

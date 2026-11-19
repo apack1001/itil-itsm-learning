@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "topologies": [
+    {"resourceId":"lab-db-01","service":"教学订单数据库","computeId":"lab-vm-01","storageId":"lab-vol-01","networkId":"lab-net-01"},
+    {"resourceId":"lab-db-02","service":"教学报表数据库","computeId":"lab-vm-02","storageId":"lab-vol-02","networkId":"lab-net-02"}
+  ],
+  "compute": [
+    {"id":"lab-vm-01","name":"数据库计算节点 01","environment":"sandbox","status":"running","vcpus":4,"memoryGiB":16,"cpuPercent":92,"ownerGroup":"计算运维组"},
+    {"id":"lab-vm-02","name":"数据库计算节点 02","environment":"sandbox","status":"running","vcpus":8,"memoryGiB":32,"cpuPercent":38,"ownerGroup":"计算运维组"}
+  ],
+  "storage": [
+    {"id":"lab-vol-01","name":"数据库数据卷 01","environment":"sandbox","status":"attached","capacityGiB":200,"usedGiB":172,"ownerGroup":"存储运维组"},
+    {"id":"lab-vol-02","name":"数据库数据卷 02","environment":"sandbox","status":"attached","capacityGiB":500,"usedGiB":160,"ownerGroup":"存储运维组"}
+  ],
+  "network": [
+    {"id":"lab-net-01","name":"数据库子网 01","environment":"sandbox","status":"available","cidr":"192.0.2.0/24","latencyMs":3,"packetLossPercent":0,"ownerGroup":"网络运维组"},
+    {"id":"lab-net-02","name":"数据库子网 02","environment":"sandbox","status":"available","cidr":"198.51.100.0/24","latencyMs":2,"packetLossPercent":0,"ownerGroup":"网络运维组"}
+  ],
+  "knowledge": [
+    {"id":"KB-LAB-001","title":"数据库计算容量排查","symptom":"compute-capacity","scope":"合成 MySQL 计算节点","steps":["核对 CPU 与业务负载","排查慢查询及连接数","评估优化或扩容"],"workaround":"评估限流与错峰，需独立授权"},
+    {"id":"KB-LAB-002","title":"数据卷容量排查","symptom":"storage-capacity","scope":"合成数据库数据卷","steps":["核对空间增长来源","检查保留策略","评估归档或扩容"],"workaround":"评估非关键写入限速，不能直接删除数据"}
+  ]
+}

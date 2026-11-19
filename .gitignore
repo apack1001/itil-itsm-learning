@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.runtime/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.env
+.env.*

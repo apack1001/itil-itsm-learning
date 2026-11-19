@@ -1,0 +1,44 @@
+{
+  "name": "workflow-studio-sandbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4608 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4608 --strictPort",
+    "test": "vitest run",
+    "test:ui": "playwright test",
+    "scenario": "tsx scripts/create-scenario.ts",
+    "skill": "node skills/workflow-sandbox/scripts/invoke.mjs",
+    "demo": "tsx scripts/demo.ts",
+    "temporal:install": "node scripts/install-temporal.mjs",
+    "temporal:server": "tsx scripts/temporal-server.ts",
+    "temporal:worker": "tsx server/temporal/worker.ts",
+    "test:temporal": "tsx scripts/test-temporal.ts"
+  },
+  "dependencies": {
+    "@temporalio/activity": "^1.26.0",
+    "@temporalio/client": "^1.26.0",
+    "@temporalio/worker": "^1.26.0",
+    "@temporalio/workflow": "^1.26.0",
+    "@xyflow/react": "^12.10.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

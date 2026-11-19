@@ -1,0 +1,62 @@
+{
+  "synthetic": true,
+  "objects": [
+    {
+      "id": "lab-db-01",
+      "type": "mysql.instance",
+      "state": "available",
+      "source": "synthetic",
+      "observedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "request-demo-01",
+      "type": "request",
+      "state": "fulfilled",
+      "source": "synthetic",
+      "observedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "rule-demo-01",
+      "type": "alert.rule",
+      "state": "configured",
+      "source": "synthetic",
+      "observedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "execution-demo-01",
+      "type": "execution",
+      "state": "verified",
+      "source": "synthetic",
+      "observedAt": "2000-01-01T00:00:00Z"
+    },
+    {
+      "id": "evidence-demo-01",
+      "type": "evidence",
+      "state": "configuration-only",
+      "source": "synthetic",
+      "observedAt": "2000-01-01T00:00:00Z"
+    }
+  ],
+  "relations": [
+    {
+      "from": "request-demo-01",
+      "type": "delivers",
+      "to": "rule-demo-01"
+    },
+    {
+      "from": "rule-demo-01",
+      "type": "monitors",
+      "to": "lab-db-01"
+    },
+    {
+      "from": "execution-demo-01",
+      "type": "produces",
+      "to": "evidence-demo-01"
+    },
+    {
+      "from": "evidence-demo-01",
+      "type": "verifies",
+      "to": "rule-demo-01"
+    }
+  ]
+}

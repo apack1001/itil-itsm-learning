@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "plan": {
+    "version": 1,
+    "planner": "offline",
+    "strategy": "reuse",
+    "spec": {
+      "resourceId": "lab-db-01",
+      "metric": "cpu",
+      "threshold": 80,
+      "minutes": 5,
+      "goal": "ensure",
+      "dashboard": false
+    },
+    "nodes": [
+      "discover",
+      "metrics",
+      "plan",
+      "reconcile",
+      "deliver",
+      "verify"
+    ]
+  }
+}

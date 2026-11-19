@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "developer": {"id":"dev-lab-01","name":"教学研发人员","team":"示例研发组"},
+  "template": {"id":"node-service-v1","name":"Node.js 服务模板","runtime":"Node.js","branch":"main","stages":["检出源码","单元测试","打包镜像"]},
+  "policy": {"id":"sandbox-standard-v1","environment":"sandbox","approval":"catalog-approved","description":"本地教学标准服务目录自动准入；不代表真实审批"},
+  "mysql": {"engine":"MySQL","version":"8.0","vcpus":2,"memoryGiB":4,"maxInstances":2,"totalStorageGiB":100},
+  "sources": [
+    {"revision":"v1","commit":"1111111111111111111111111111111111111111","digest":"sha256:1111111111111111111111111111111111111111111111111111111111111111","testCount":12},
+    {"revision":"v2","commit":"2222222222222222222222222222222222222222","digest":"sha256:2222222222222222222222222222222222222222222222222222222222222222","testCount":15}
+  ]
+}

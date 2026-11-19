@@ -1,0 +1,5 @@
+[
+  {"id":"workflow-sandbox","name":"运维与 ITSM Skill","version":"2.0.0","description":"在 Workflow Studio Demo 中执行告警、资源诊断、Incident、Problem 和 Change 草案流程。","definition":"skills/workflow-sandbox/SKILL.md","workflows":["ensure","inspect","observe","resources","incident","problem","change"],"entrypoint":"run-workflow-v1"},
+  {"id":"demo-service-request","name":"应用与资源申请 Skill","version":"2.0.0","description":"申请应用工作空间；通过 Temporal 完成 MySQL 显式审批、幂等交付与验收。","definition":"skills/demo-service-request/SKILL.md","workflows":["request-app","request-mysql"],"entrypoint":"run-workflow-v1"},
+  {"id":"demo-application-delivery","name":"构建发布 Skill","version":"1.0.0","description":"在 Demo 中执行应用 CI 构建、制品交付、测试环境发布与版本回滚。","definition":"skills/demo-application-delivery/SKILL.md","workflows":["build","release","rollback"],"entrypoint":"run-workflow-v1"}
+]
