@@ -2,7 +2,7 @@
 
 这是一套通用的学习材料与可执行教学样例。主线是：用共享的运维对象连接独立工作，把领域能力封装成 Action，通过 Spoke 与 Subflow 形成能够回读验收的 Workflow。
 
-所有资源、指标、规则与执行记录均为合成教学数据。材料围绕通用设计与合成案例展开。示例不连接数据库、外部模型或远程监控服务。
+教学样例中的资源、指标、规则与执行记录均为合成数据。材料围绕通用设计与合成案例展开，公开案例阅读笔记另行注明来源，并区分来源事实与教学设计。示例不连接数据库、外部模型或远程监控服务。
 
 ## 阅读顺序
 
@@ -13,6 +13,8 @@
 5. [教学讲稿](workflow-practice-speech.md) → [交互 Demo](examples/README.md) → [验收方法](05-training-and-validation/01-acceptance.md)。
 
 [文档地图](document-catalog.md)列出全部主题，[阅读版](workflow-practice-speech.html)可在浏览器本地打开。
+
+新增阅读：[从告警响应到共同服务模型](03-reference-patterns/02-alert-response-and-service-model.md)。结合公开案例，学习告警、Incident、Problem 的职责边界，以及 CSDM 关系如何参与实际响应；附原创示意图与[来源资料](03-reference-patterns/resources/alert-response-reading-list.md)。
 
 ## 启动交互 Demo
 

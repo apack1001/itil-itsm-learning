@@ -6,6 +6,8 @@
 - [Subflow 编排与执行语义](02-product-research/03-subflow-and-execution.md)
 - [从意图到可验收 Workflow](02-product-research/04-intent-to-workflow.md)
 - [监控告警领域的通用落地模式](03-reference-patterns/01-monitoring-and-alerting.md)
+- [从告警响应到共同服务模型](03-reference-patterns/02-alert-response-and-service-model.md)
+- [告警响应学习笔记：来源和参考资料](03-reference-patterns/resources/alert-response-reading-list.md)
 - [运维本体：对象、关系、观测和动作](04-operational-design-and-roadmap/01-operational-ontology.md)
 - [工作对象与独立状态机](04-operational-design-and-roadmap/02-state-machines.md)
 - [可用能力、覆盖与正确完成](04-operational-design-and-roadmap/03-capability-metrics.md)
